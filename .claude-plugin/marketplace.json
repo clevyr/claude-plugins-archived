@@ -1,0 +1,16 @@
+{
+  "name": "clevyr",
+  "owner": { "name": "Clevyr" },
+  "metadata": { "description": "Claude Code plugins from Clevyr" },
+  "plugins": [
+    {
+      "name": "kubedb",
+      "description": "Teaches agents to use kubedb for databases in Kubernetes",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/clevyr/kubedb.git",
+        "path": "contrib/claude"
+      }
+    }
+  ]
+}
